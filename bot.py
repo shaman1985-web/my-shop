@@ -24,8 +24,8 @@ except Exception as e:
     logging.warning(f"LLM не загружена (это не ошибка): {e}")
 
 # ============ SETTINGS ============
-API_TOKEN = '8111990921:AAG83nHEOlxIH88O8jzFPB03WFZBC3h_53o'  # <-- твой токен
-ADMIN_ID = 6181665867                                         # <-- твой ID
+API_TOKEN = ''  # <-- твой токен
+ADMIN_ID = # <-- твой ID
 DB_PATH = os.path.join(os.getcwd(), "shop.db")
 IMAGES_DIR = os.path.join(os.getcwd(), "images")
 QR_PATH = os.path.join(os.getcwd(), "qr.png")
@@ -545,3 +545,4 @@ if __name__ == "__main__":
         dp.run_polling(bot)
     except Exception as e:
         logging.error(f"❌ Ошибка запуска: {e}")
+
